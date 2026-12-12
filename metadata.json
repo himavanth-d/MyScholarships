@@ -1,0 +1,6 @@
+{
+  "name": "MyScholarship",
+  "description": "India's Scholarship and Government Scheme Discovery Portal — helping students in Karnataka and across India discover verified scholarships, check eligibility, and organize applications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
